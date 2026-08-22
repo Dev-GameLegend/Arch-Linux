@@ -1,0 +1,72 @@
+/* ============================================================
+   LAUNCHER — hover sliding drawer
+   ============================================================ */
+/* reset child modules so the GTK Revealer doesn't double-pad them */
+#custom-distro,
+#custom-editor {
+    background-color: transparent;
+    border: none;
+    margin: 0;
+    padding: 0px 5px;
+    box-shadow: none;
+}
+#custom-office {
+    background-color: transparent;
+    border: none;
+    margin: 0;
+    padding: 0px 5px;
+    box-shadow: none;
+}
+#custom-files {
+    background-color: transparent;
+    border: none;
+    margin: 0;
+    padding: 0px 2px;
+    box-shadow: none;
+}
+#custom-browser {
+    background-color: transparent;
+    border: none;
+    margin: 0;
+    padding: 0px 2px;
+    box-shadow: none;
+}
+#custom-messenger {
+    background-color: transparent;
+    border: none;
+    margin: 0;
+    padding: 0px 2px;
+    box-shadow: none;
+}
+#group-launcher {
+    background-color: @carbon_fiber;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 2px 6px;
+    margin: 4px 2px;
+    transition: all 0.25s ease-in-out;
+}
+#group-launcher:hover {
+    box-shadow: 0px 0px 8px @petronas_dim;
+}
+/* Arch/distro toggle icon */
+#custom-distro {
+    color: @petronas;
+    font-size: 16px;
+    padding: 0 8px;
+    min-width: 20px;
+}
+/* sliding app icons — shared by every "custom" module listed in
+   group/launcher's "modules" array via the "launcher-app" class */
+#group-launcher .launcher-app {
+    color: @silver_arrow;
+    font-size: 14px;
+    padding: 10px 8px;
+    min-width: 20px;
+    border-radius: 12px;
+    transition: all 0.2s ease-in-out;
+}
+#group-launcher .launcher-app:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: @petronas;
+}
