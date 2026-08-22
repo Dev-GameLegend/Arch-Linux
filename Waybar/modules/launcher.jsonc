@@ -1,0 +1,61 @@
+{
+    // ============================================================
+    //  LAUNCHER — hover-reveal app drawer
+    //
+    //  To add a new app:
+    //    1. Add a "custom/yourapp" block below
+    //    2. Add "custom/yourapp" to the "modules" array here
+    //  That's it — styling is shared automatically via
+    //  style/launcher.css (.launcher-app class).
+    // ============================================================
+
+    "group/launcher": {
+        "orientation": "horizontal",
+        "spacing": 0,
+        "drawer": {
+            "transition-duration": 300,
+            "children-class": "launcher-app",
+            "transition-left-to-right": true,
+            "click-to-reveal": false   // true = click to open, false = hover to open
+        },
+        "modules": [
+            "custom/distro",
+            "custom/editor",
+            "custom/office",
+            "custom/files",
+            "custom/browser",
+            "custom/messenger"
+        ]
+    },
+
+    "custom/distro": {
+        "format": "󰣇 ",
+        "tooltip": false
+    },
+    "custom/editor": {
+        "format": " ",
+        "on-click": "vscodium",
+        "tooltip-format": "VSCodium"
+    },
+    "custom/office": {
+        "format": " ",
+        "on-click": "libreoffice",
+        "tooltip-format": "LibreOffice"
+    },
+    "custom/files": {
+        "format": " ",
+        "on-click": "dolphin",
+        "tooltip-format": "Files"
+    },
+    "custom/browser": {
+        "format": " ",
+        "on-click": "chromium",
+        "tooltip-format": "Browser"
+    },
+    "custom/messenger": {
+        "format": " ",
+        "on-click": "discord",
+        "tooltip-format": "Discord"
+    }
+}
+
