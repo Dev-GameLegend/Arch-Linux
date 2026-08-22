@@ -1,0 +1,179 @@
+/**
+ * Mercedes-AMG Petronas F1 Team — Rofi Theme
+ * Colors inspired by the W-series livery:
+ *   Petronas Teal  #00A19C / #00D2BE
+ *   Black          #0A0A0A / #151515
+ *   Silver         #C7C9CB
+ *   Accent Red     #E10600 (Mercedes star / sponsor accent)
+ */
+
+* {
+    /* Core palette */
+    f1-teal:        #00D2BEFF;
+    f1-teal-dark:   #00A19CFF;
+    f1-black:       #0B0B0BFF;
+    f1-black-alt:   #151818FF;
+    f1-silver:      #C7C9CBFF;
+    f1-white:       #F2F2F2FF;
+    f1-red:         #E10600FF;
+    f1-grey-text:   #8A9494FF;
+
+    background-color:  transparent;
+    text-color:         @f1-white;
+
+    margin:  0px;
+    padding: 0px;
+    spacing: 0px;
+}
+
+window {
+    location:        center;
+    anchor:           center;
+    width:            560px;
+    background-color: @f1-black;
+    border:           2px solid;
+    border-color:     @f1-teal;
+    border-radius:    10px;
+    padding:          0px;
+}
+
+mainbox {
+    background-color: @f1-black;
+    border-radius:    10px;
+    padding:          0px;
+    children:  [ "inputbar", "message", "listview" ];
+}
+
+/* ---------- Top input bar ---------- */
+inputbar {
+    background-color: @f1-black-alt;
+    text-color:        @f1-white;
+    border:            0px 0px 2px 0px solid;
+    border-color:      @f1-teal;
+    border-radius:     10px 10px 0px 0px;
+    padding:           14px 18px;
+    spacing:           10px;
+    children: [ "textbox-search-icon", "entry" ];
+}
+
+textbox-search-icon {
+    expand:      false;
+    /* ↓↓↓ Change ONLY this line to swap the search icon. Safe options:
+       "🔍"  emoji magnifying glass (works everywhere, no special font)
+       ">"   plain arrow
+       "::"  plain text marker
+       ""   Nerd Font glyph (needs a Nerd Font installed + font below updated)
+    */
+    str:         " ";
+    text-color:  @f1-teal;
+    font:        "sans-serif 13";
+    vertical-align: 0.5;
+    margin:      0px 4px 0px 0px;
+}
+
+entry {
+    text-color:      @f1-white;
+    placeholder:      "Search...";
+    placeholder-color: @f1-grey-text;
+    cursor:           text;
+    vertical-align:   0.5;
+}
+
+/* ---------- Message / status row ---------- */
+message {
+    background-color: @f1-black-alt;
+    border:            0px 0px 1px 0px solid;
+    border-color:      @f1-teal-dark;
+    padding:           6px 18px;
+}
+
+textbox {
+    text-color: @f1-silver;
+}
+
+/* ---------- List of results ---------- */
+listview {
+    background-color: @f1-black;
+    columns:            1;
+    lines:              8;
+    spacing:            4px;
+    padding:            10px 8px;
+    cycle:              true;
+    dynamic:            true;
+    scrollbar:          true;
+}
+
+scrollbar {
+    width:            4px;
+    border-radius:     4px;
+    handle-color:      @f1-teal;
+    handle-width:      4px;
+    background-color:  @f1-black-alt;
+}
+
+element {
+    background-color: transparent;
+    text-color:         @f1-silver;
+    border:             0px;
+    border-radius:      6px;
+    padding:            8px 12px;
+    spacing:            10px;
+    orientation:        horizontal;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color:         @f1-silver;
+}
+
+element normal.urgent {
+    background-color: transparent;
+    text-color:         @f1-red;
+}
+
+element normal.active {
+    background-color: transparent;
+    text-color:         @f1-teal;
+}
+
+element alternate.normal {
+    background-color: transparent;
+    text-color:         @f1-silver;
+}
+
+element alternate.urgent {
+    background-color: transparent;
+    text-color:         @f1-red;
+}
+
+element alternate.active {
+    background-color: transparent;
+    text-color:         @f1-teal;
+}
+
+element selected.normal {
+    background-color: @f1-teal;
+    text-color:         @f1-black;
+    border-radius:      6px;
+}
+
+element selected.urgent {
+    background-color: @f1-red;
+    text-color:         @f1-white;
+}
+
+element selected.active {
+    background-color: @f1-teal-dark;
+    text-color:         @f1-black;
+}
+
+element-icon {
+    size:             1.1em;
+    vertical-align:    0.5;
+}
+
+element-text {
+    vertical-align: 0.5;
+    text-color:      inherit;
+}
+
