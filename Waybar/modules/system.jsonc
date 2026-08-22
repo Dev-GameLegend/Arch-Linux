@@ -1,0 +1,27 @@
+{
+    // ============================================================
+    //  SYSTEM MONITORS — disk / memory / cpu
+    //  Lower "interval" = more frequent polling = more CPU used
+    //  by waybar itself. Leave cpu/memory as-is unless you notice
+    //  waybar itself showing up in your usage stats.
+    // ============================================================
+
+    "disk": {
+        "interval": 30,
+        "format": "󱙋 {percentage_used}%",
+        "tooltip-format": "Disk ({path}): {used} / {total}",
+        "path": "/"
+    },
+    "memory": {
+        "interval": 5,
+        "format": "󰍛 {percentage}%",
+        "tooltip-format": "RAM: {used:0.1f}GB / {total:0.1f}GB"
+    },
+    "cpu": {
+        "interval": 2,
+        "format": "󰻠 {usage}%",
+        "tooltip-format": "CPU load: {usage}%"
+    }
+}
+
+
