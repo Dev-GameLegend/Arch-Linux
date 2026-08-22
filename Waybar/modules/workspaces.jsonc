@@ -1,0 +1,60 @@
+{
+    // ============================================================
+    //  WORKSPACES — center module
+    //  Colors/pill styling live in style/workspaces.css, not here.
+    //
+    //  To add an app icon: add "window-class": "icon-glyph" to
+    //  "window-rewrite" below. Find the class with `hyprctl clients`.
+    // ============================================================
+
+    "hyprland/workspaces": {
+        "format": "{icon} {windows}",
+        "persistent-workspaces": {
+            "*": 5
+        },
+        "window-rewrite-default": "󰊠",
+        "window-rewrite": {
+            "alacritty": "󰆍",
+            "libreoffice": " ",
+            "chromium": " ",
+            "code": "󰨞",
+            "azahar": "",
+            "obsidian": "󰹕",
+            "mousepad": "󱓧",
+            "discord": " ",
+            "spotify": "",
+            "org.kde.kdeconnect.app": "󰦉",
+            "org.qbittorrent.qBittorrent": "󰘿",
+            "xdg-desktop-portal-gtk": "",
+            "dolphin": " ",
+            "yazi": "󰇥",
+            "imv": "󰄄",
+            "swappy": "󰄄",
+            "org.gnome.FileRoller": "",
+            "vlc": "󰕼",
+            "mpv": "󰕼",
+            "blueman-manager": "󰂯",
+            "pavucontrol": "󱕂",
+            "nm-connection-editor": "󰐻",
+            "nwg-look": "󰒓",
+            "qt5ct": "󰒓",
+            "qt6ct": "󰒓",
+            "designer": "󰒓",
+            "linguist": "󰒓",
+            "assistant": "󰒓",
+            "pixeltool": "󰒓",
+            "qdbusviewer": "󰒓"
+        },
+        "format-icons": {
+            "active": "󰮯",
+            "special": "󱁂",
+            "default": "󰊠",
+            "urgent": "󰧵",
+            "empty": " "
+        },
+        "show-special": true,
+        "all-outputs": true
+    }
+}
+
+
