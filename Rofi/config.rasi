@@ -1,0 +1,18 @@
+configuration {
+    modi:                       "drun,run,window,ssh";
+    show-icons:                 true;
+    icon-theme:                 "Papirus";
+    display-drun:               " Apps";
+    display-run:                " Run";
+    display-window:             " Window";
+    display-ssh:                " SSH";
+    drun-display-format:        "{icon} {name}";
+    font:                       "JetBrainsMono Nerd Font 11";
+    hide-scrollbar:             false;
+    sidebar-mode:                false;
+    disable-history:            false;
+    matching:                   "fuzzy";
+}
+
+@import "mercedes-f1.rasi"
+
