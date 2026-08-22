@@ -1,0 +1,16 @@
+/* ============================================================
+   WAYBAR STYLE — MAIN ENTRY
+   Edit the partials in ./style/ for day-to-day tweaks — this
+   file just wires them together in the right order.
+   ============================================================ */
+
+@import url("style/colors.css");
+@import url("style/base.css");
+@import url("style/launcher.css");
+@import url("style/pill-modules.css");
+@import url("style/workspaces.css");
+@import url("style/status.css");
+@import url("style/animations.css");
+
+
+
