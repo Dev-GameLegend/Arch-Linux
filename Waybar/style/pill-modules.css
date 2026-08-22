@@ -1,0 +1,40 @@
+/* ============================================================
+   SHARED "FLOATING PILL" LOOK
+   Every standard module (everything except the launcher &
+   workspaces, which have their own files) uses this shape.
+   Adding a new module? Add its #id to both selector lists below
+   and it matches the rest of the bar automatically.
+   ============================================================ */
+#cpu,
+#memory,
+#disk,
+#workspaces,
+#network,
+#bluetooth,
+#battery,
+#clock,
+#custom-notification,
+#tray {
+    background-color: @carbon_fiber;
+    padding: 2px 10px;
+    margin: 4px 2px;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.25s ease-in-out;
+}
+
+/* generic hover glow, reused by system + status modules
+   (workspaces has its own hover behavior — see workspaces.css) */
+#cpu:hover,
+#memory:hover,
+#disk:hover,
+#network:hover,
+#bluetooth:hover,
+#battery:hover,
+#clock:hover,
+#custom-notification:hover {
+    background-color: #2a2a2a;
+    color: @petronas;
+    box-shadow: 0px 0px 8px @petronas_dim;
+}
+
