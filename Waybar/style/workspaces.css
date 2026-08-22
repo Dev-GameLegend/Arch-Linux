@@ -1,0 +1,28 @@
+/* ============================================================
+   WORKSPACES — center module
+   ============================================================ */
+#workspaces {
+    padding: 2px 6px;
+}
+#workspaces button {
+    color: @silver_arrow;
+    padding: 0 8px;
+    border-radius: 12px;
+    transition: all 0.25s ease-in-out;
+    margin: 2px 1px;
+}
+#workspaces button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    box-shadow: none;
+}
+#workspaces button.active {
+    background-color: @petronas;
+    color: #000000;
+    box-shadow: 0px 0px 10px @petronas_dim;
+}
+#workspaces button.urgent {
+    background-color: @amg_red;
+    color: #ffffff;
+}
+
+
