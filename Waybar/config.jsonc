@@ -1,0 +1,46 @@
+{
+    // ============================================================
+    //  WAYBAR — MAIN CONFIG
+    //  This file only controls bar geometry and which modules load
+    //  where. Module *behavior* lives in ./modules/*.jsonc — edit
+    //  those files, not this one, when customizing a module.
+    // ============================================================
+
+    "layer": "top",
+    "position": "top",
+    "margin-top": 8,
+    "margin-left": 15,
+    "margin-right": 15,
+    "margin-bottom": 0,
+    "height": 38,
+    "spacing": 6,
+
+    // Module definitions are split by group. Add a new entry here
+    // whenever you add a new module file.
+    "include": [
+        "~/.config/waybar/modules/launcher.jsonc",
+        "~/.config/waybar/modules/system.jsonc",
+        "~/.config/waybar/modules/workspaces.jsonc",
+        "~/.config/waybar/modules/status.jsonc"
+    ],
+
+    // --- BAR LAYOUT ---
+    "modules-left": [
+        "group/launcher",
+        "disk",
+        "memory",
+        "cpu"
+    ],
+    "modules-center": [
+        "hyprland/workspaces"
+    ],
+    "modules-right": [ 
+        "network",
+        "bluetooth",
+        "battery",
+        "clock",
+        "custom/notification",
+        "tray"
+    ]
+}
+
