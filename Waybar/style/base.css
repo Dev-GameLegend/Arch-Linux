@@ -1,0 +1,16 @@
+/* ============================================================
+   GLOBAL DEFAULTS
+   ============================================================ */
+* {
+    font-family: "JetBrainsMono Nerd Font", "FontAwesome";
+    font-size: 13px;
+    font-weight: bold;
+    border: none;
+    border-radius: 0;
+}
+
+window#waybar {
+    background-color: transparent;
+    color: @silver_arrow;
+}
+
