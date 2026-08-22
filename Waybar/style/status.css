@@ -1,0 +1,26 @@
+/* ============================================================
+   STATUS ROW — module-specific colors/quirks
+   (shared pill shape + hover glow live in pill-modules.css)
+   ============================================================ */
+#mpris {
+    color: @petronas;
+}
+#custom-notification {
+    color: @petronas;
+    padding-right: 12px;
+    padding-left: 12px;
+}
+#battery.charging {
+    color: @petronas;
+}
+#battery.warning:not(.charging) {
+    color: #FFB86C;
+}
+#battery.critical:not(.charging) {
+    color: @amg_red;
+    animation: blink 1.5s linear infinite;
+}
+#tray {
+    padding: 2px 12px;
+}
+
