@@ -98,3 +98,24 @@ pkglist----------------------------------
   97 │ zoxide
   98 │ zram-generator
   99 │ zsh
+
+  aur-pkgs---------
+  1 │ antigravity
+   2 │ antigravity-ide
+   3 │ arduino-ide-bin
+   4 │ brave-origin-bin
+   5 │ claude-desktop
+   6 │ gemini-desktop-bin
+   7 │ helium-browser-bin
+   8 │ mcontrolcenter-bin
+   9 │ msi-ec-dkms-git
+  10 │ otf-departure-mono
+  11 │ paru
+  12 │ paru-debug
+  13 │ sddm-astronaut-theme
+  14 │ shelly
+  15 │ spicetify-cli
+  16 │ timeshift-autosnap
+  17 │ tty-clock-git
+  18 │ vencord
+  19 │ wlogout
